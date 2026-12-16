@@ -1,0 +1,40 @@
+/*Estilos base */
+* { 
+    box-sizing: border-box; 
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin:0;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; 
+    line-height: 1.6; 
+    color: #e8e8e8;
+    background: #101418;
+}
+:root { 
+    --verde: #b7ed68;
+    --fondo-claro:#1a2229;
+}
+a {
+    color: var(--verde);
+}
+header, footer {
+    padding: 1rem 8%; background: #080b0e;
+}
+
+/*Cabecera y nav*/
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin:0;
+    color: var(--verde);
+}
+nav{
+    display: flex;
+    gap:1rem;
+}
