@@ -18,6 +18,11 @@ body {
 }
 a {
     color: var(--verde);
+    text-decoration: none;
+}
+
+a:hover {
+    text-shadow: 1px 1px 3px #b7ed68;
 }
 header, footer {
     padding: 1rem 8%; background: #080b0e;
@@ -25,6 +30,9 @@ header, footer {
 
 /* CABECERA Y MENÚ*/
 header {
+    position:sticky;
+    top:0;
+    z-index: 10;
     display:flex;
     justify-content:space-between;
     align-items: center;
@@ -46,21 +54,53 @@ section {
     .hero {
         min-height: 330px;
         background: var(--fondo-claro);
+        display: flex;
+        align-items: center;
+        gap: 2rem;
     }
     .hero h2 {
         font-size: 2.5rem;
-        line-height: 1.2;
+        line-height: 0.5;
+    }
+
+    .hero img {
+        width: min(35%, 300px);
+        height: 240px;
+        object-fit:cover;
+        
+    }
+
+    .hero-texto {
+        flex: 1;
     }
     .proyectos {
         display:grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 1rem;
+        line-height: 1.3;
+        
+    }
+
+    .proyectos article {
+        padding: 0 0 1rem;
+        overflow:hidden;
+    }
+
+    .proyectos article h3, .proyectos article p {
+        margin-inline: 1rem;
+    }
+
+    .proyectos article img {
+        display: block;
+        width: 100%;
+        object-fit: cover;
+        margin-bottom: 1rem;
     }
 
 article {
     padding: 1rem;
     background: var(--fondo-claro);
-    border-left: 3px solid var(--verde);    
+    border-top: 3px solid var(--verde);    
 }
     .nota {
         color:#aaa;
