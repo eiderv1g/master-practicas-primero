@@ -67,3 +67,29 @@ article {
         font-size: .9rem
     }
 
+/* FORMULARIO */
+form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+input, textarea, button { 
+    padding: .7rem;
+    font: inherit;
+}
+button {
+    width: fit-content;
+    border: 0;
+    background: var(--verde);
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+/* PARA LAS PANTALLAS PEQUEÑITAS */
